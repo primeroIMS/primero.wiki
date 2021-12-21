@@ -11,7 +11,7 @@ To implement:
        type: 'calculated',
        calculation: {
          type: 'number',
-         expression: { sum: ['feelings_worthlessness', 'feeling_detached', 'feeling_badly_treated', ...] }
+         expression: { sum: ['feelings_worthlessness', 'feeling_detached', 'feeling_badly_treated', ...}
        },
        display_name_en: 'Score'
      )
@@ -34,8 +34,12 @@ To implement:
   - Always permit null values
   - Make sure that existing constraints apply: eg. integers should range from  -2_147_483_648 to 2_147_483_647 
 
-* Calculations will be performed on the front end. See:
-  - 
+* Calculations will be performed on the front end. 
+  - See expression evaluator library `app/javascript/libs/expressions/parse-expression.js`
+  - We implemented skip logic and conditional options using this expression library. See: 
+    - `app/javascript/components/record-form/form/subforms/subform-dialog-fields/component.jsx`
+    - `app/javascript/components/record-form/components/render-form-sections.js`
+
 
 
 
