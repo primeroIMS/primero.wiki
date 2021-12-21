@@ -34,7 +34,9 @@ To implement:
   - Always permit null values
   - Make sure that existing constraints apply: eg. integers should range from  -2_147_483_648 to 2_147_483_647 
 
-* 
+* Calculations will be performed on the front end. See:
+  - 
+
 
 
 
