@@ -39,7 +39,7 @@ To implement:
   - We implemented skip logic and conditional options using this expression library. See: 
     - `app/javascript/components/record-form/form/subforms/subform-dialog-fields/component.jsx`
     - `app/javascript/components/record-form/components/render-form-sections.js`
-
+  - Note that the lookup values are actually strings. The new `sum` and `average` functions can try to cast strings to int.
 
 
 
